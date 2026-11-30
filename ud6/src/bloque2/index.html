@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bloque 2 · Promesas · Repaso UD6 · Taller La Cadena</title>
+    <link rel="stylesheet" href="/pagina/estilos.css" />
+  </head>
+  <body>
+    <!-- La página de prueba del bloque 2. Es HTML normal: aquí ves el escenario sobre el que trabajan tus funciones.
+         Tu código está en promesas.js; prueba.js lo conecta con este HTML. -->
+    <header>
+      <h1><a href="/">Repaso UD6 para el Parcial 2 · Asíncrono, fetch y JSON</a></h1>
+      <nav id="bloques"></nav>
+    </header>
+    <main id="app">
+      <p class="panel" id="aviso-carga">⏳ Cargando tus funciones… Si este aviso no se va, tu fichero no se puede cargar:
+        mira el recuadro rojo de Vite (fichero y línea; la llave o el paréntesis que sobra suele estar unas líneas ANTES)
+        o la consola (F12). Si Vite marca la línea 1, el fallo está en otro sitio: un paréntesis o unas comillas sin
+        cerrar. Si pone «does not provide an export named …», has quitado o cambiado el <code>export</code> de esa función.</p>
+      <h2 class="titulo-bloque">Bloque 2 · Promesas</h2>
+      <div class="panel">
+        <h2>🧩 El escenario</h2>
+        <p>La página de prueba del bloque (este HTML está en src/bloque2/index.html). Úsala, con F12 abierto (Network, Application). Lo que hacen tus funciones sale en el registro de abajo.</p>
+        <div class="escenario" id="escenario">
+          <p>
+            <button type="button" id="mecanico">nombreDelMecanico(1, …)</button>
+            <button type="button" id="proveedores">compararProveedores("Cadena", …)</button>
+            <button type="button" id="limite">conTiempoLimite(pedir("/api/lento"), 1000)</button>
+          </p>
+          <p><small>Abre F12 → Network: verás cada petición a /api/… y cuánto tarda. En compararProveedores, «Pedal» siempre falla (500).</small></p>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./prueba.js"></script>
+  </body>
+</html>

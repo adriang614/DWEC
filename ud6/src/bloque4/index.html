@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bloque 4 · fetch · Repaso UD6 · Taller La Cadena</title>
+    <link rel="stylesheet" href="/pagina/estilos.css" />
+  </head>
+  <body>
+    <!-- La página de prueba del bloque 4. Es HTML normal: aquí ves el escenario sobre el que trabajan tus funciones.
+         Tu código está en api.js; prueba.js lo conecta con este HTML. -->
+    <header>
+      <h1><a href="/">Repaso UD6 para el Parcial 2 · Asíncrono, fetch y JSON</a></h1>
+      <nav id="bloques"></nav>
+    </header>
+    <main id="app">
+      <p class="panel" id="aviso-carga">⏳ Cargando tus funciones… Si este aviso no se va, tu fichero no se puede cargar:
+        mira el recuadro rojo de Vite (fichero y línea; la llave o el paréntesis que sobra suele estar unas líneas ANTES)
+        o la consola (F12). Si Vite marca la línea 1, el fallo está en otro sitio: un paréntesis o unas comillas sin
+        cerrar. Si pone «does not provide an export named …», has quitado o cambiado el <code>export</code> de esa función.</p>
+      <h2 class="titulo-bloque">Bloque 4 · fetch</h2>
+      <div class="panel">
+        <h2>🧩 El escenario</h2>
+        <p>La página de prueba del bloque (este HTML está en src/bloque4/index.html). Úsala, con F12 abierto (Network, Application). Lo que hacen tus funciones sale en el registro de abajo.</p>
+        <div class="escenario" id="escenario">
+          <p>cargarCatalogo(url, pintar, { limite: 2000 }) con:
+            <button type="button" data-url="/piezas.json">/piezas.json</button>
+            <button type="button" data-url="/vacio.json">/vacio.json</button>
+            <button type="button" data-url="/api/caido">/api/caido (500)</button>
+            <button type="button" data-url="/api/lento">/api/lento (5 s)</button>
+          </p>
+          <div class="estado"><em>Pulsa un botón</em></div>
+          <p><button type="button" id="enviar">Terminar una reparación y enviarla a /api/facturas</button></p>
+          <p><small>Mira cada petición en F12 → Network: el código (200, 201, 500…), las cabeceras, lo que se envía (Payload) y la respuesta. La de /api/lento sale «(canceled)».</small></p>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./prueba.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bloque 1 · El event loop y los temporizadores · Repaso UD6 · Taller La Cadena</title>
+    <link rel="stylesheet" href="/pagina/estilos.css" />
+  </head>
+  <body>
+    <!-- La página de prueba del bloque 1. Es HTML normal: aquí ves el escenario sobre el que trabajan tus funciones.
+         Tu código está en tiempo.js; prueba.js lo conecta con este HTML. -->
+    <header>
+      <h1><a href="/">Repaso UD6 para el Parcial 2 · Asíncrono, fetch y JSON</a></h1>
+      <nav id="bloques"></nav>
+    </header>
+    <main id="app">
+      <p class="panel" id="aviso-carga">⏳ Cargando tus funciones… Si este aviso no se va, tu fichero no se puede cargar:
+        mira el recuadro rojo de Vite (fichero y línea; la llave o el paréntesis que sobra suele estar unas líneas ANTES)
+        o la consola (F12). Si Vite marca la línea 1, el fallo está en otro sitio: un paréntesis o unas comillas sin
+        cerrar. Si pone «does not provide an export named …», has quitado o cambiado el <code>export</code> de esa función.</p>
+      <h2 class="titulo-bloque">Bloque 1 · El event loop y los temporizadores</h2>
+      <div class="panel">
+        <h2>🧩 El escenario</h2>
+        <p>La página de prueba del bloque (este HTML está en src/bloque1/index.html). Úsala, con F12 abierto (Network, Application). Lo que hacen tus funciones sale en el registro de abajo.</p>
+        <div class="escenario" id="escenario">
+          <p><button type="button" id="avisos">programarAvisos(…) con 3 avisos: 1,5 s · 0,5 s · 1 s</button></p>
+          <p><button type="button" id="pedir">Pedir un presupuesto (cancelable, tarda 3 s)</button> <button type="button" id="cancelar">Cancelar</button></p>
+          <p><small>Abre F12 → Consola: los avisos salen con console.log, cada uno a su hora.</small></p>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./prueba.js"></script>
+  </body>
+</html>

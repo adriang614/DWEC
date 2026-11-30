@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bloque 5 · JSON y localStorage · Repaso UD6 · Taller La Cadena</title>
+    <link rel="stylesheet" href="/pagina/estilos.css" />
+  </head>
+  <body>
+    <!-- La página de prueba del bloque 5. Es HTML normal: aquí ves el escenario sobre el que trabajan tus funciones.
+         Tu código está en guardado.js; prueba.js lo conecta con este HTML. -->
+    <header>
+      <h1><a href="/">Repaso UD6 para el Parcial 2 · Asíncrono, fetch y JSON</a></h1>
+      <nav id="bloques"></nav>
+    </header>
+    <main id="app">
+      <p class="panel" id="aviso-carga">⏳ Cargando tus funciones… Si este aviso no se va, tu fichero no se puede cargar:
+        mira el recuadro rojo de Vite (fichero y línea; la llave o el paréntesis que sobra suele estar unas líneas ANTES)
+        o la consola (F12). Si Vite marca la línea 1, el fallo está en otro sitio: un paréntesis o unas comillas sin
+        cerrar. Si pone «does not provide an export named …», has quitado o cambiado el <code>export</code> de esa función.</p>
+      <h2 class="titulo-bloque">Bloque 5 · JSON y localStorage</h2>
+      <div class="panel">
+        <h2>🧩 El escenario</h2>
+        <p>La página de prueba del bloque (este HTML está en src/bloque5/index.html). Úsala, con F12 abierto (Network, Application). Lo que hacen tus funciones sale en el registro de abajo.</p>
+        <div class="escenario" id="escenario">
+          <p>
+            <button type="button" id="guardar">Guardar 2 reparaciones (con reparacionAJSON)</button>
+            <button type="button" id="cargar">cargarReparaciones(localStorage)</button>
+            <button type="button" id="romper">Romper lo guardado ("{roto")</button>
+          </p>
+          <p><small>Míralo en F12 → Application (Aplicación) → Local Storage → http://localhost:5173, clave «taller:reparaciones». Puedes cambiarlo a mano: tu código no puede reventar.</small></p>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./prueba.js"></script>
+  </body>
+</html>
